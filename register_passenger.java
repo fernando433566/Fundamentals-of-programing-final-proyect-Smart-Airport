@@ -21,7 +21,7 @@ public class registerPassenger {
 
 
     public static String findID() {
-        File f = new File("passengers.csv");
+        File f = new File("passengers-data.csv");
 		try {
 			Scanner reader = new Scanner (f); 
 			while (reader.hasNextLine()) {
@@ -41,7 +41,7 @@ public class registerPassenger {
 
     public static void savePassenger(int passengerID, String name, int flightID, String priorityGroup, boolean oversizedLuggage) {
      try {
-			FileWriter writer = new FileWriter("passengers.csv", true);
+			FileWriter writer = new FileWriter("passengers-data.csv", true);
 			writer.append(
                     passengerID+","+
 					name+","+
